@@ -886,6 +886,13 @@
 
         <div class="obs-grid" id="obsGrid"></div>
 
+        <div class="card" style="margin-bottom:22px; background:var(--blue-100); border-color:#c5d7ea;">
+          <h3 style="font-size:1.08rem; margin-bottom:6px;" data-i18n="commTitle">Cartes universelles commerciales</h3>
+          <p style="margin:0; font-size:0.86rem; color:var(--blue-900); font-weight:500;" data-i18n-html="commBody">
+            Il existe déjà des cartes de remplacement génériques fermées (séries <strong>XN-999</strong>, <strong>SXY2200</strong>, etc.). Leur succès prouve que le besoin est réel — il manque une version <strong>ouverte, documentée et programmable</strong>.
+          </p>
+        </div>
+
         <div class="table-wrap">
           <table>
             <thead>
@@ -1062,6 +1069,10 @@
               </div>
               <p data-i18n="ghDesc">Sources, profils YAML, post-mortems de cartes HS et Discussions / Issues.</p>
               <button class="btn btn-blue hub-open" data-hub="github" data-i18n="ghBtn">Ouvrir GitHub</button>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <a class="btn btn-sm" style="flex:1;" href="https://github.com/Houcembot/openwash-hub/discussions" target="_blank" rel="noopener noreferrer" data-i18n="ghDisc">Discussions</a>
+                <a class="btn btn-sm" style="flex:1;" href="https://github.com/Houcembot/openwash-hub/issues" target="_blank" rel="noopener noreferrer" data-i18n="ghIssues">Issues</a>
+              </div>
             </div>
             <div class="hub-card">
               <div class="hub-head">
@@ -1130,7 +1141,7 @@
         nav2Title: "Faisabilité & DIY", nav2Sub: "ESP32, Klipper & Open-Source",
         nav3Title: "Comprendre la machine", nav3Sub: "6 organes, cycle & OEM",
         nav4Title: "Matériel & Communauté", nav4Sub: "BOM, YAML & canaux",
-        sbFooter: "Cliquez sur un chiffre (1–4) pour naviguer entre les étapes.",
+        sbFooter: "Mode 1% de temps · Clean-room · Aucune vente · Sécurité 230 V",
         safetyStrip: "<strong>⚠ Sécurité 230 V :</strong> Projet expérimental open-hardware. Isolation galvanique, Klixon mécanique en série et mise à la terre obligatoires.",
         s1Kicker: "Étape 1 · Le constat", s1Title: "Explorer le problème",
         s1Lead: "Des dizaines de kilos de cuve inox, de moteur et d’acier encore sains finissent à la casse pour une simple carte électronique grillée autour de 5 ans.",
@@ -1175,7 +1186,7 @@
           { cat: "study", tag: "Étude", title: "Global E-waste Monitor 2024", desc: "62 Mt de déchets électroniques en 2022 (UNITAR/ITU).", url: "https://ewastemonitor.info/the-global-e-waste-monitor-2024/" }
         ],
         s3Kicker: "Étape 3 · Architecture", s3Title: "Comprendre la machine",
-        s3Lead: "La logique d’un cycle est simple : 6 étapes, 6 organes principaux et des groupes OEM qui partagent souvent des bases communes.",
+        s3Lead: "Approche clean-room : plutôt que d’extraire des firmwares propriétaires, nous documentons le comportement externe (capteurs, brochage, chronogramme) — 6 étapes, 6 organes principaux et des groupes OEM communs.",
         stepLabel: "ÉTAPE", cyPlay: "Lecture auto du cycle", cyPause: "Pause",
         cySteps: [
           { label: "1. Verrouillage", title: "Verrouillage porte", desc: "Le verrou thermique ferme le contact de sécurité avant toute action." },
@@ -1208,13 +1219,15 @@
         uiBtn: "1 bouton + LED", uiOled: "Écran OLED / matrice LED", uiWifi: "Wi-Fi/BT local (ESP32)",
         bomRelay: "<strong>Relais 16 A / SSR</strong> (résistance 2000 W)",
         bomTriac: "<strong>Triac + zero-cross</strong> + tachy isolé",
-        bomOpto: "<strong>Optocoupleurs &amp; alim isolée</strong>",
+        bomOpto: "<strong>Optocoupleurs, alim isolée &amp; filtres RC (snubber)</strong>",
         bomBox: "<strong>Boîtier étanche</strong> / support 3D",
         bomAccel: "<strong>Accéléromètre MEMS</strong> (balourd / TinyML)",
         bomTotalLabel: "Budget estimatif :", yamlTitle: "Aperçu profile.yaml", copyYaml: "Copier YAML",
         safetyBanner: "<h3>⚠ Sécurité 230 V — Non négociable</h3><strong>Isolation galvanique obligatoire :</strong> ne branchez jamais un câble USB sur une carte reliée au secteur. Utilisez des <strong>relais 16 A minimum ou SSR</strong> pour la chauffe (~1 800–2 200 W), conservez le <strong>Klixon mécanique en série</strong>, la mise à la terre du châssis et un watchdog firmware. Expérimentation à vos propres risques.",
         statusLive: "Actif", statusSoon: "À venir",
-        ghDesc: "Sources, profils YAML, post-mortems de cartes HS et Discussions / Issues.", ghBtn: "Ouvrir GitHub",
+        commTitle: "Cartes universelles commerciales",
+        commBody: "Il existe déjà des cartes de remplacement génériques fermées (séries <strong>XN-999</strong>, <strong>SXY2200</strong>, etc.). Leur succès prouve que le besoin est réel — il manque une version <strong>ouverte, documentée et programmable</strong>.",
+        ghDesc: "Sources, profils YAML, post-mortems de cartes HS et Discussions / Issues.", ghBtn: "Ouvrir GitHub", ghDisc: "Discussions", ghIssues: "Issues",
         dcDesc: "Échanges directs entre makers, électroniciens et réparateurs sur les prototypes.", dcBtn: "Aperçu Discord",
         rdDesc: "Progrès, photos de machines sauvées et questions indexées par Google.", rdBtn: "Modèle Reddit",
         copyTemplate: "Copier le modèle", closeBtn: "Fermer", copied: "Copié !",
@@ -1232,7 +1245,7 @@
         nav2Title: "Feasibility & DIY", nav2Sub: "ESP32, Klipper & Open-Source",
         nav3Title: "How it works", nav3Sub: "6 organs, cycle & OEM",
         nav4Title: "Hardware & Community", nav4Sub: "BOM, YAML & channels",
-        sbFooter: "Click a number (1–4) to jump between stages.",
+        sbFooter: "1% time mode · Clean-room · Non-commercial · 230 V safety",
         safetyStrip: "<strong>⚠ 230 V Safety:</strong> Experimental open-hardware project. Galvanic isolation, series mechanical Klixon, and chassis earthing are mandatory.",
         s1Kicker: "Step 1 · The issue", s1Title: "Explore the problem",
         s1Lead: "Tens of kilos of healthy stainless drum, motor and steel frame end up in landfill because a single potted or under-built control board fails around year 5.",
@@ -1277,7 +1290,7 @@
           { cat: "study", tag: "Study", title: "Global E-waste Monitor 2024", desc: "62 Mt of e-waste in 2022 (UNITAR/ITU).", url: "https://ewastemonitor.info/the-global-e-waste-monitor-2024/" }
         ],
         s3Kicker: "Step 3 · Architecture", s3Title: "How the machine works",
-        s3Lead: "Wash cycle logic is simple: 6 steps, 6 main organs, and OEM groups that often share common hardware platforms.",
+        s3Lead: "Clean-room approach: instead of extracting proprietary firmware, we document external behavior (sensors, pinout, timing) — 6 steps, 6 main organs and shared OEM platforms.",
         stepLabel: "STEP", cyPlay: "Auto-play cycle", cyPause: "Pause",
         cySteps: [
           { label: "1. Door lock", title: "Door lock", desc: "The thermal lock closes the safety switch before any motion or heating." },
@@ -1310,13 +1323,15 @@
         uiBtn: "1 button + LED", uiOled: "OLED / LED matrix screen", uiWifi: "Local Wi-Fi/BLE (ESP32)",
         bomRelay: "<strong>16 A relay / SSR</strong> (2000 W heater)",
         bomTriac: "<strong>Triac + zero-cross</strong> + isolated tacho",
-        bomOpto: "<strong>Optocouplers &amp; isolated PSU</strong>",
+        bomOpto: "<strong>Optocouplers, isolated PSU &amp; RC snubbers</strong>",
         bomBox: "<strong>Sealed enclosure</strong> / 3D mount",
         bomAccel: "<strong>MEMS accelerometer</strong> (unbalance / TinyML)",
         bomTotalLabel: "Estimated budget:", yamlTitle: "profile.yaml preview", copyYaml: "Copy YAML",
         safetyBanner: "<h3>⚠ 230 V Safety — Non-negotiable</h3><strong>Mandatory galvanic isolation:</strong> never plug a USB cable into a board tied to mains. Use <strong>16 A minimum relays or SSR</strong> for the ~1800–2200 W heater, keep the <strong>series mechanical Klixon</strong>, chassis earth and a firmware watchdog. Experiment at your own risk.",
         statusLive: "Live", statusSoon: "Coming soon",
-        ghDesc: "Source files, YAML profiles, board post-mortems, Discussions & Issues.", ghBtn: "Open GitHub",
+        commTitle: "Commercial universal boards",
+        commBody: "Closed generic replacement boards already exist (<strong>XN-999</strong>, <strong>SXY2200</strong> series, etc.). Their demand proves the need is real — what’s missing is an <strong>open, documented and programmable</strong> version.",
+        ghDesc: "Source files, YAML profiles, board post-mortems, Discussions & Issues.", ghBtn: "Open GitHub", ghDisc: "Discussions", ghIssues: "Issues",
         dcDesc: "Direct chats between makers, electronics engineers and repairers.", dcBtn: "Discord preview",
         rdDesc: "Progress updates, rescued machines and Google-indexed Q&A.", rdBtn: "Reddit template",
         copyTemplate: "Copy template", closeBtn: "Close", copied: "Copied!",
@@ -1334,7 +1349,7 @@
         nav2Title: "الجدوى ومشاريع DIY", nav2Sub: "ESP32 و Klipper",
         nav3Title: "فهم الغسالة", nav3Sub: "6 عناصر، الدورة و OEM",
         nav4Title: "العتاد والمجتمع", nav4Sub: "المكونات و YAML",
-        sbFooter: "انقر على رقم (1–4) للانتقال بين المراحل.",
+        sbFooter: "وضع 1% من الوقت · Clean-room · غير ربحي · سلامة 230 V",
         safetyStrip: "<strong>⚠ سلامة 230 فولت:</strong> مشروع تجريبي مفتوح المصدر. العزل الغلفاني وترموستات Klixon الميكانيكي والتأريض أمور إلزامية.",
         s1Kicker: "المرحلة 1 · المشكلة", s1Title: "استكشاف المشكلة",
         s1Lead: "تُرمى عشرات الكيلوغرامات من الحوض الفولاذي والمحرك والهيكل السليم بسبب تعطل لوحة إلكترونية بسيطة بعد نحو 5 سنوات.",
@@ -1379,7 +1394,7 @@
           { cat: "study", tag: "دراسة", title: "Global E-waste Monitor 2024", desc: "62 مليون طن من النفايات الإلكترونية في 2022.", url: "https://ewastemonitor.info/the-global-e-waste-monitor-2024/" }
         ],
         s3Kicker: "المرحلة 3 · المعمارية", s3Title: "فهم الغسالة",
-        s3Lead: "منطق الدورة بسيط: 6 مراحل، 6 عناصر رئيسية، وعائلات OEM تتشارك غالباً نفس الأساس.",
+        s3Lead: "منهج Clean-room: بدلاً من استخراج البرامج المغلقة نوثّق السلوك الخارجي (الحساسات، التوصيل، التوقيت) — 6 مراحل و6 عناصر رئيسية وعائلات OEM مشتركة.",
         stepLabel: "المرحلة", cyPlay: "تشغيل تلقائي للدورة", cyPause: "إيقاف مؤقت",
         cySteps: [
           { label: "1. القفل", title: "قفل الباب", desc: "يغلق القفل الحراري مفتاح الأمان قبل أي دوران أو تسخين." },
@@ -1412,13 +1427,15 @@
         uiBtn: "زر واحد + LED", uiOled: "شاشة OLED / مصفوفة LED", uiWifi: "Wi-Fi/BLE محلي (ESP32)",
         bomRelay: "<strong>مرحل 16 A / SSR</strong> (سخان 2000 واط)",
         bomTriac: "<strong>ترياك + zero-cross</strong> + تاكومتر معزول",
-        bomOpto: "<strong>عوازل ضوئية ومصدر طاقة معزول</strong>",
+        bomOpto: "<strong>عوازل ضوئية ومصدر معزول ومرشحات RC (snubber)</strong>",
         bomBox: "<strong>علبة مقاومة للرطوبة</strong> / طباعة ثلاثية الأبعاد",
         bomAccel: "<strong>حساس تسارع MEMS</strong> (التوازن / TinyML)",
         bomTotalLabel: "الميزانية التقديرية:", yamlTitle: "معاينة profile.yaml", copyYaml: "نسخ YAML",
         safetyBanner: "<h3>⚠ سلامة 230 فولت — غير قابلة للتفاوض</h3><strong>العزل الغلفاني إلزامي:</strong> لا توصل كابل USB أبداً بلوحة متصلة بالتيار المنزلي. استخدم <strong>مرحلات 16 A على الأقل أو SSR</strong> للسخان (~1800–2200 واط)، واحتفظ بـ <strong>Klixon الميكانيكي على التسلسل</strong> والتأريض ومراقب watchdog. التجربة على مسؤوليتك الخاصة.",
         statusLive: "نشط", statusSoon: "قريباً",
-        ghDesc: "الملفات المصدرية وملفات YAML وتقارير الأعطال والنقاشات.", ghBtn: "فتح GitHub",
+        commTitle: "اللوحات التجارية العامة",
+        commBody: "توجد بالفعل لوحات بديلة تجارية مغلقة (سلاسل <strong>XN-999</strong> و <strong>SXY2200</strong> وغيرها). نجاحها يثبت أن الحاجة حقيقية — ما ينقص هو نسخة <strong>مفتوحة وموثّقة وقابلة للبرمجة</strong>.",
+        ghDesc: "الملفات المصدرية وملفات YAML وتقارير الأعطال والنقاشات.", ghBtn: "فتح GitHub", ghDisc: "النقاشات", ghIssues: "المشكلات",
         dcDesc: "حوارات مباشرة بين الصانعين ومهندسي الإلكترونيات والمصلحين.", dcBtn: "معاينة Discord",
         rdDesc: "تقدم المشروع وصور الغسالات المنقذة وأسئلة المجتمع.", rdBtn: "نموذج Reddit",
         copyTemplate: "نسخ النموذج", closeBtn: "إغلاق", copied: "تم النسخ!",
