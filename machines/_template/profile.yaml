@@ -1,0 +1,18 @@
+# Gabarit profile.yaml — OpenWash Hub
+machine:
+  brand: "MARQUE"
+  model: "MODELE"
+  year_approx: 2015
+  oem_board_family: "inconnu"
+
+motor:
+  type: "universal_brushed" # universal_brushed | asynchronous | inverter_bldc
+  tachometer_pulses_per_rev: null
+
+sensors:
+  ntc_resistance_25c_ohms: null
+  pressure_switch_type: "mechanical" # mechanical | analog_frequency
+  door_lock_feedback: true
+
+notes:
+  safety_warning: "Conserver le thermostat mécanique Klixon en série sur la résistance de chauffe."
