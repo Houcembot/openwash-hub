@@ -14,7 +14,7 @@ Every year, tons of mechanically healthy washing machines (stainless drum, motor
 
 I just launched **OpenWash Hub**, a clean-room open-source observatory & lab (MIT / CC BY-SA 4.0) inspired by Klipper's architecture: one common controller + YAML machine profiles.
 
-- **Site:** https://houcembot.github.io/openwash-hub/
+- **Site:** https://openwash.pages.dev
 - **Repo:** https://github.com/Houcembot/openwash-hub
 - **Safety first:** 230 V mains + water + ~2000 W heater. No proprietary firmware hosted; strict galvanic isolation & mechanical Klixon thermostat rules.
 
@@ -25,7 +25,7 @@ On jette des lave-linge mécaniquement sains (cuve inox, moteur, châssis) à ca
 
 Je lance **OpenWash Hub** : un observatoire & labo open-source (*clean-room*, MIT / CC BY-SA 4.0) pour documenter le fonctionnement réel des lave-linge et les faire revivre avec un contrôleur ESP32 + profils YAML (façon Klipper).
 
-- Site : https://houcembot.github.io/openwash-hub/
+- Site : https://openwash.pages.dev
 - GitHub : https://github.com/Houcembot/openwash-hub
 
 Projet 100 % open-source, gratuit, sécurité 230 V prioritaire. Contributions bienvenues ! #OpenSource #RightToRepair #ESP32 #Hardware
